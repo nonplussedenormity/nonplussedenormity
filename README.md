@@ -1,4 +1,4 @@
-# Hi, I'm Ghufran
+# Hi
 
 I'm an electrical engineering graduate interested in mechatronics and robotics. I like building machines and working on the parts that make them move, from mechanical design and 3D-printed components to power distribution, motor control, and software.
 
