@@ -16,7 +16,7 @@ I'm an electrical engineering graduate interested in mechatronics and robotics. 
 | --- | --- |
 | [Mobile Robotics](https://github.com/nonplussedenormity/mobile-robotics) | Homework and the course project from Mobile Robotics, including robot trajectories, EKF localization, EKF-SLAM, and ROS 2. |
 | [IoT Smart Home](https://github.com/nonplussedenormity/iot-smart-home) | A context-aware IoT smart home project with an ESP32 node, MQTT and HTTPS, and an AWS pipeline. |
-| Shehri | A research project. The repository is not ready yet. |
+| [Shehri](https://github.com/nonplussedenormity/shehri-civic-research) | A research project. |
 | [Applied Digital Image Processing](https://github.com/nonplussedenormity/applied-digital-image-processing) | A project on segmenting cracks in images of concrete using a Frangi filter in MATLAB, together with four course assignments. |
 | [Power Electronics Lab](https://github.com/nonplussedenormity/power-electronics-lab) | Lab reports from Power Electronics, including rectifier PCB design, device characteristics, and buck, boost, buck-boost, and H-bridge circuits. |
 | [Basic Electronics](https://github.com/nonplussedenormity/basic-electronics) | A cascaded transistor amplifier that I worked on with my partner, with PSpice simulations, a breadboard photo, and reports. |
